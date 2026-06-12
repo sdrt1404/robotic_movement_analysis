@@ -1,0 +1,2 @@
+# Trained NN models are saved here automatically.
+# nn_model.pkl and nn_scaler.pkl are generated on first run.
